@@ -13,6 +13,13 @@ Install the latest version of python (3.13.3) that is compatible with the librar
 * To do this download the installer from a machine with internet from the official site https://www.python.org/downloads/ and upload it to the machine without internet. Run it there and modify the installation to be included in the path (it is the last checkbox and in the next step the next one unchecked. NOTE: you should only check two new boxes). Keep the installer in the computer, as it can modify it later.
 
 **To install the libraries in the machine**
-In a machine with internet search for the library's whl file with the following considerations:
-* The 
-Open the terminal in the 
+1. In a machine with internet search for the library's whl file with the following considerations:
+* The python version should match (e.g. 313 means the 3.13 version, you can check the version with python --version in the terminal)
+* The architecture of the machine should match the file's name (e.g. amd64 for a windows machine, you can also download multiple files and check them individually)
+NOTE: If the error "[filename].whl is not a supported wheel on this platform" pops up, then the considerations where not met.
+2. Upload the files to the machine 
+Open the terminal in the folder where 
+The libraries required are numpy, typing extensions and pyvisa.
+
+https://pypi.org/project/numpy/#files
+https://pypi.org/project/typing-extensions/#files
