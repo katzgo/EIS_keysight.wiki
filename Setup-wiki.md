@@ -16,10 +16,11 @@ Install the latest version of python (3.13.3) that is compatible with the librar
 1. In a machine with internet search for the library's whl file with the following considerations:
 * The python version should match (e.g. 313 means the 3.13 version, you can check the version with python --version in the terminal)
 * The architecture of the machine should match the file's name (e.g. amd64 for a windows machine, you can also download multiple files and check them individually)
-NOTE: If the error "[filename].whl is not a supported wheel on this platform" pops up, then the considerations where not met.
-2. Upload the files to the machine 
-Open the terminal in the folder where 
-The libraries required are numpy, typing extensions and pyvisa.
-
+NOTE: If the error "[filename].whl is not a supported wheel on this platform" pops up later, then the considerations where not met.
+2. Upload the files to the machine without internet in a local folder.
+3. Open the terminal in the folder where the files are at and run 
+`pip install [filename].whl`
+The libraries required are numpy, typing extensions and pyvisa. Perform steps 1 to 3 to install them locally.
+These are the links where the files are located and the names of the files that worked in t
 https://pypi.org/project/numpy/#files
 https://pypi.org/project/typing-extensions/#files
