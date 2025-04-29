@@ -21,6 +21,10 @@ NOTE: If the error "[filename].whl is not a supported wheel on this platform" po
 3. Open the terminal in the folder where the files are at and run 
 `pip install [filename].whl`
 The libraries required are numpy, typing extensions and pyvisa. Perform steps 1 to 3 to install them locally.
-These are the links where the files are located and the names of the files that worked in t
-https://pypi.org/project/numpy/#files
-https://pypi.org/project/typing-extensions/#files
+These are the links where the files are located and the names of the files that worked in the laboratory computer. typing extensions should be installed before pyvisa because it is its dependency.
+* https://pypi.org/project/numpy/#files
+numpy-2.2.5-cp313-cp313-win_amd64.whl
+* https://pypi.org/project/typing-extensions/#files
+typing_extensions-4.13.2-py3-none-any.whl 
+* https://pypi.org/project/PyVISA/#files
+pyvisa-1.15.0-py3-none-any.whl
